@@ -22,7 +22,7 @@ describeGallerySmoke({
     credits: 'LOCAL PROJECT TEAMS',
     chip: {
       item: '957ca713-c1c0-5491-8542-164f00239bf4',
-      project: 'Sharing History - Arab-Ottoman-European relations in the 19th century.',
+      project: 'Sharing History',
       className: 'mwnf-chip--AWE',
     },
     noticeItem: '1b55ef6a-0fb1-56d2-9274-4f0775c2cee9',
